@@ -17,7 +17,7 @@ My background combines civil engineering, information management, and startup pr
 
 | Project | What it is | My role | Stack / methods |
 |---|---|---|---|
-| [Xiaoxiang Intelligent Control website](https://xxzktech.com) | Public website for an industrial AI and robotics startup serving the aluminium industry | Led the end-to-end website build | React, Node.js, CSS |
+| [Xiaoxiang Intelligent Control website](https://xxzktech.com) | Public website for an industrial AI and robotics startup serving the aluminium industry | Led the end-to-end website build | Vue, JavaScript, CSS |
 | **Bench M** | Intelligent bridge span-layout design and review workbench | Product design and development | Soft constraints, scheme generation, professional review, decision records |
 | **Industrial measurement robot interface** | Control-terminal front end for aluminium electrolysis superheat inspection | Front-end design and implementation | Figma, front-end prototyping |
 | **NLP sentiment classification** | Classification of 50,000 IMDb reviews | Data cleaning, feature engineering, model comparison | Python, TF-IDF, Naive Bayes, Random Forest |
@@ -25,7 +25,7 @@ My background combines civil engineering, information management, and startup pr
 ## Tech stack
 
 - **Languages:** Python, Java, JavaScript, SQL
-- **Web:** React, Node.js, CSS, HTML
+- **Web:** Vue, React, Node.js, CSS, HTML
 - **Data:** MySQL, SQL Server, Feishu multidimensional tables
 - **Tools:** Git, Figma, Postman, Linux, VMware
 - **Currently strengthening:** data structures & algorithms, probability, linear algebra, machine-learning foundations, operating systems, computer networks
