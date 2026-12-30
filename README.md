@@ -1,4 +1,4 @@
-# Xinyan Zhou
+# MikstZun
 
 **Co-founder @ Xiaoxiang Intelligent Control | Industrial AI & Robotics Software | Incoming MSc CS @ HKU**
 
@@ -17,7 +17,7 @@ My background combines civil engineering, information management, and startup pr
 
 | Project | What it is | My role | Stack / methods |
 |---|---|---|---|
-| [Xiaoxiang Intelligent Control website](https://xxzktech.com) | Public website for an industrial AI and robotics startup serving the aluminium industry | Led the end-to-end website build | Vue, JavaScript, CSS |
+| [Xiaoxiang Intelligent Control website](https://github.com/MikstZun/xxzktech-website-showcase) | Public website for an industrial AI and robotics startup serving the aluminium industry | Led the end-to-end website build | Vue, JavaScript, CSS |
 | **Bench M** | Intelligent bridge span-layout design and review workbench | Product design and development | Soft constraints, scheme generation, professional review, decision records |
 | **Industrial measurement robot interface** | Control-terminal front end for aluminium electrolysis superheat inspection | Front-end design and implementation | Figma, front-end prototyping |
 | **NLP sentiment classification** | Classification of 50,000 IMDb reviews | Data cleaning, feature engineering, model comparison | Python, TF-IDF, Naive Bayes, Random Forest |
@@ -38,5 +38,4 @@ My background combines civil engineering, information management, and startup pr
 
 ## Contact
 
-- LinkedIn: https://www.linkedin.com/in/xinyan-zhou-589591459/
 - Website: https://xxzktech.com
